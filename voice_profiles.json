@@ -1,0 +1,14 @@
+{
+  "VYRE-VOICE-CA3C8B": {
+    "voice": "hi-IN-SwaraNeural",
+    "pitch": 37,
+    "rate": -2,
+    "uploaded_ref": ""
+  },
+  "VYRE-VOICE-2C8DF5": {
+    "voice": "en-US-AvaMultilingualNeural",
+    "pitch": 0,
+    "rate": 0,
+    "uploaded_ref": ""
+  }
+}
